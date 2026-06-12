@@ -1,0 +1,19 @@
+.h5peditor-memory-game {
+  /* Hide list title and collapse button of a card's media */
+  .field-name-cardPair .content > .field.list:has([for^="field-card"]) .h5p-editor-flex-wrapper {
+    display: none;
+  }
+
+  /* Remove group wrapper apperance of Memory Game (group needed for this very widget, but should appear plain) */
+  .field-name-memorygame {
+    > .title {
+      display: none;
+    }
+
+    > .content {
+      background: transparent;
+      border: none;
+      padding: 0;
+    }
+  }
+}
